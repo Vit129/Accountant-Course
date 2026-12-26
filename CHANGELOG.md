@@ -3,6 +3,21 @@
 All notable changes to Accountant-Learning are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and Accountant-Learning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## [0.9.7] - 2026-12-26
+
+### Added
+- Add 18 interactive lessons and Mock Exam Set 7 for CPD, Accounting Act, and NPAEs ([`06722ff`](https://github.com/Vit129/Accountant-Course/commit/06722fff5fd4fdd21f371e53ac78adff8212864b))
+
+### Documentation
+- Add project CLAUDE.md ([`8d5c197`](https://github.com/Vit129/Accountant-Course/commit/8d5c19781522475a9f369ee0e2a3ff88a3474526))
+- Add ARCHITECTURE.md, CONTEXT.md, docs/adr, docs/agents ([`01d1b0a`](https://github.com/Vit129/Accountant-Course/commit/01d1b0a5b1fdda33de4e8f4832d9405e1fd09d18))
+- Update agent-memory location to central agent-memory-private ([`9d5192b`](https://github.com/Vit129/Accountant-Course/commit/9d5192be94bf848acd417ea4c65a9774f6fa08ef))
+- Update copyright notice with co-authors ([`63c4221`](https://github.com/Vit129/Accountant-Course/commit/63c4221e4d6646d9811a9590c6a5e5c8cf29c2a6))
+- Point agent memory path to unified-memory-vault ([#16](https://github.com/Vit129/Accountant-Course/pull/16)) ([`9745e12`](https://github.com/Vit129/Accountant-Course/commit/9745e127bc79bd7247bbd4be5f38f67a8fd68939))
+
+### Fixed
+- Align package.json with v0.9.6 ([`f9b4076`](https://github.com/Vit129/Accountant-Course/commit/f9b40762272174d95e5e850cee339783fe754c57))
+
 ## [0.9.6] - 2026-08-16
 
 ### Added
